@@ -6,6 +6,7 @@ Shared image and asset library for iVALT, served at **https://resources.ivalt.co
 
 - `index.html` — responsive gallery with search, full-size preview (lightbox), and copy-direct-link / download actions.
 - `images/` — source assets (PNG, JPG, WebP).
+- `clearly-you/` — email verification success and failed pages the iVALT API redirects Clearly You users to.
 - `vercel.json` — cache headers and clean URLs for the Vercel deployment.
 
 ## Local preview
